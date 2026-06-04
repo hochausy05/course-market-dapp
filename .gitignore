@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+blockchain/node_modules/
+
+# env files
+.env
+.env.local
+.env.development
+.env.production
+
+# build
+dist/
+build/
+
+# hardhat
+blockchain/artifacts/
+blockchain/cache/
+blockchain/typechain-types/
+
+# logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
